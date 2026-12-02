@@ -13,8 +13,6 @@
 - link:
     ~/Documents/WindowsPowerShell/Microsoft.PowerShell_profile.ps1: pwsh/Microsoft.PowerShell_profile.ps1
     ~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1: pwsh/Microsoft.PowerShell_profile.ps1
-    # ~/.vim: vim
-    # ~/.vimrc: vim/vimrc
     # ~/.julia/config/startup.jl: julia/startup.jl
     # ~/.latexmkrc: latex/latexmkrc
     ~/themes: pwsh/themes

@@ -124,7 +124,6 @@ oh-my-posh font install
 
 - `zsh` — default shell
 - `git` — clone and manage the dotfiles repository
-- `vim` — terminal text editor
 - `neovim` — main editor (see the Neovim section below for its own, more extensive
   dependency list)
 - `font-firacode-nerd` — Nerd Font used by the terminal prompt and icons
