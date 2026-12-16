@@ -155,6 +155,12 @@ window-rule {
     open-maximized true
 }
 
+// Webex runs under X11 (see its launcher) and niri floats it; tile it so the move keys work.
+window-rule {
+    match app-id="webex"
+    open-floating false
+}
+
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
     Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
