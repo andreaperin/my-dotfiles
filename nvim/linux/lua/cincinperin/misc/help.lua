@@ -80,7 +80,7 @@ local groups = {
     title = "LaTeX (localleader = \\)",
     entries = {
       { "\\ll", "Compile (latexmk)" },
-      { "\\lv", "Forward search -- jump to cursor location in Okular" },
+      { "\\lv", "Forward search -- jump to cursor location in Zathura" },
       { "\\lt", "Toggle table of contents" },
       { "\\lc", "Clean build files" },
       { "\\le", "Show compile errors (quickfix)" },
